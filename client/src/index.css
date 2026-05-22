@@ -1,0 +1,144 @@
+/* ================= GLOBAL ================= */
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+* {
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+}
+
+body {
+  background-color: #f8f9fa;
+}
+
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-fill {
+  flex: 1;
+}
+
+footer {
+  margin-top: auto;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  backdrop-filter: blur(6px);
+}
+
+/* ================= SOCIAL ICON ================= */
+
+.social-icon {
+  color: white;
+  transition: 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #ffd700;
+  transform: scale(1.2) rotate(5deg);
+}
+
+/* ================= PAGE FADE ANIMATION ================= */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-animate {
+  animation: fadeInUp 0.6s ease;
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero {
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* ================= CARD HOVER EFFECT ================= */
+
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Optional special category card effect */
+.category-card {
+  cursor: pointer;
+}
+
+.category-card:hover {
+  transform: translateY(-10px) scale(1.03);
+}
+
+/* ================= BUTTON EFFECT ================= */
+
+.btn {
+  border-radius: 30px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* Yellow button glow */
+.btn-warning:hover {
+  box-shadow: 0 8px 20px rgba(255, 193, 7, 0.5);
+}
+
+/* ================= USER ICON ================= */
+
+#userIcon {
+  width: 35px;
+  height: 35px;
+  background-color: white;
+  color: #0d6efd;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+/* ================= SMOOTH DROPDOWN ================= */
+
+.dropdown-menu {
+  border-radius: 12px;
+  animation: fadeInUp 0.3s ease;
+}
